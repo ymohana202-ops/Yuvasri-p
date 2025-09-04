@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuvasri P | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Yuvasri P</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Hello, I'm Yuvasri P</h2>
+    <p>BCA Student at Sri Vasavi College Self Finance Wing (2024-2027), Bharathiyar University</p>
+    <p>Learning HTML, CSS, JavaScript & passionate about Web Development</p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Applications student with a strong interest in IT and web development.
+      I love creating clean and professional websites. Currently learning HTML, CSS, and JavaScript.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <h2>Services I Provide</h2>
+    <p>I create basic and clean web development pages for personal and small projects. If you need a simple, responsive design, I can help!</p>
+    <a href="#" class="btn">View My Portfolio</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <div class="contact-card">📧 ymohana202@gmail.com</div>
+      <div class="contact-card">📞 8610980295</div>
+      <div class="contact-card">📍 Erode</div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © <span id="year"></span> Yuvasri P | Blue & White Modern Portfolio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
